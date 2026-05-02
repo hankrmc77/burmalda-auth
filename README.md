@@ -10,3 +10,4 @@ Simple Python authentication system with logging and statistics.
 
 ## Run
 python3 main.py
+# burmalda-auth
